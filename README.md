@@ -10,7 +10,7 @@ I am especially interested in building reliable products that combine hardware, 
 
 ## 🚀 What I'm Currently Working On
 
-### EcoCollector
+### ECollector
 
 EcoCollector is a smart waste-management solution designed for cities and public facilities. The system uses cameras, sensors, embedded hardware, and artificial intelligence to monitor waste levels, identify recyclable materials, and improve waste collection operations.
 
